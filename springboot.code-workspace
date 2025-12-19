@@ -1,0 +1,12 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "java.format.settings.url": "",
+    "java.format.settings.profile": "",
+    "java.compile.nullAnalysis.mode": "automatic"
+  }
+}
